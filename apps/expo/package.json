@@ -85,7 +85,7 @@
     "wagmi": "^2.9.8"
   },
   "devDependencies": {
-    "@babel/core": "^7.17.9",
+    "@babel/core": "^7.29.6",
     "@expo/metro-config": "~0.10.0",
     "@tamagui/babel-plugin": "^1.97.0",
     "@types/fast-text-encoding": "^1",
